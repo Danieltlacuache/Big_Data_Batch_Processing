@@ -1,0 +1,46 @@
+/mnt/yarn/usercache/hadoop/appcache/application_1776896566007_0003/container_1776896566007_0003_02_000001/pyspark.zip/pyspark/context.py:365: RuntimeWarning: Failed to add file [s3://big-bata-project-edgs/src/spark_utils.py] specified in 'spark.submit.pyFiles' to Python path:
+  /mnt/yarn/usercache/hadoop/filecache/24
+  /mnt/yarn/usercache/hadoop/appcache/application_1776896566007_0003/spark-4c56b28a-068d-40f4-8e6a-addb6be8f4c2/userFiles-b13fbfcb-7929-457d-a8c5-7644777fba99
+  /mnt/yarn/usercache/hadoop/filecache/20/__spark_libs__17767108056169165340.zip/spark-core_2.12-3.5.6-amzn-2.jar
+  /mnt/yarn/usercache/hadoop/appcache/application_1776896566007_0003/container_1776896566007_0003_02_000001/__pyfiles__
+  /mnt/yarn/usercache/hadoop/appcache/application_1776896566007_0003/container_1776896566007_0003_02_000001/pyspark.zip
+  /mnt/yarn/usercache/hadoop/appcache/application_1776896566007_0003/container_1776896566007_0003_02_000001/py4j-0.10.9.7-src.zip
+  /usr/lib64/python311.zip
+  /usr/lib64/python3.11
+  /usr/lib64/python3.11/lib-dynload
+  /usr/local/lib64/python3.11/site-packages
+  /usr/local/lib/python3.11/site-packages
+  /usr/lib64/python3.11/site-packages
+  /usr/lib/python3.11/site-packages
+  warnings.warn(
+--- FASE 1: Ingestión de Datos ---
+--- FASE 2: Transformaciones (Data Cleaning & Enrichment) ---
+--- FASE 3: Persistencia de Datos ---
+--- FASE 4: Validación ---
++--------+------------+------------------+--------------------+--------------+
+|VendorID|payment_type|           avg_tip|       total_revenue|Pickup_Borough|
++--------+------------+------------------+--------------------+--------------+
+|    NULL|           3|12.540946069283589|2.3310280520000055E7|       Unknown|
+|    NULL|           4|12.521997386208254| 2.323148773000007E7|       Unknown|
+|    NULL|           2|12.502299999590932|2.3208309029999983E7|       Unknown|
+|    NULL|           1|12.490798900883528| 2.322881152999999E7|       Unknown|
+|    NULL|           2|  12.5021039104543| 9.996714582600235E8|         Bronx|
+|    NULL|           4| 12.49909176325714| 9.988491163999751E8|         Bronx|
+|    NULL|           1|12.499635047554388| 9.989411016899893E8|         Bronx|
+|    NULL|           3|12.498315505274228| 9.993984325500057E8|         Bronx|
+|    NULL|           2|12.500175491161162|4.6493773216998994E8| Staten Island|
+|    NULL|           1|12.498596849908088|4.6443643049999535E8| Staten Island|
+|    NULL|           4|12.494645982535376| 4.646853946299988E8| Staten Island|
+|    NULL|           3|12.493409064508404|4.6486782715000117E8| Staten Island|
+|    NULL|           3|12.508476687446958|2.3281755099999893E7|           EWR|
+|    NULL|           2|12.499419542769306| 2.317079304000002E7|           EWR|
+|    NULL|           1|12.497960095549306| 2.332546549999994E7|           EWR|
+|    NULL|           4| 12.49460147690249| 2.329410478000002E7|           EWR|
+|    NULL|           4|12.511835871612227|2.3207602589999966E7|           N/A|
+|    NULL|           1|12.506467465969756|2.3322290440000057E7|           N/A|
+|    NULL|           3|12.500040939399874| 2.320371100000005E7|           N/A|
+|    NULL|           2|12.492790228707216|2.3140679679999948E7|           N/A|
++--------+------------+------------------+--------------------+--------------+
+only showing top 20 rows
+
+Pipeline completado. Resultados en: s3://big-bata-project-edgs/output/taxi_processed/
